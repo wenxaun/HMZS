@@ -1,0 +1,61 @@
+{
+  "name": "order_status_stats",
+  "title": "订单状态统计",
+  "schemas": [
+    {
+      "name": "stat_date",
+      "title": "统计日期",
+      "type": "Date"
+    },
+    {
+      "name": "period_type",
+      "title": "统计周期",
+      "type": "String"
+    },
+    {
+      "name": "customers",
+      "title": "客户数",
+      "type": "Number"
+    },
+    {
+      "name": "leads",
+      "title": "线索数",
+      "type": "Number"
+    },
+    {
+      "name": "appointments",
+      "title": "试驾数",
+      "type": "Number"
+    },
+    {
+      "name": "small_deposit",
+      "title": "小订数量",
+      "type": "Number"
+    },
+    {
+      "name": "big_deposit",
+      "title": "大定数量",
+      "type": "Number"
+    },
+    {
+      "name": "defeated",
+      "title": "退单/战败数量",
+      "type": "Number"
+    },
+    {
+      "name": "pending_orders",
+      "title": "待处理订单数",
+      "type": "Number"
+    },
+    {
+      "name": "completed_orders",
+      "title": "已成交订单数",
+      "type": "Number"
+    },
+    {
+      "name": "is_active",
+      "title": "是否启用",
+      "type": "Boolean"
+    }
+  ]
+}

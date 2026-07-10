@@ -1,0 +1,31 @@
+{
+  "name": "followup_method",
+  "title": "跟进方式配置",
+  "schemas": [
+    {
+      "name": "method_code",
+      "title": "方式编码",
+      "type": "String"
+    },
+    {
+      "name": "method_name",
+      "title": "方式名称",
+      "type": "String"
+    },
+    {
+      "name": "method_icon",
+      "title": "方式图标",
+      "type": "String"
+    },
+    {
+      "name": "sort_order",
+      "title": "排序",
+      "type": "Number"
+    },
+    {
+      "name": "is_active",
+      "title": "是否启用",
+      "type": "Boolean"
+    }
+  ]
+}

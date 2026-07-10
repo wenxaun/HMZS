@@ -1,0 +1,31 @@
+{
+  "name": "followup_stage",
+  "title": "跟进阶段配置",
+  "schemas": [
+    {
+      "name": "stage_code",
+      "title": "阶段编码",
+      "type": "String"
+    },
+    {
+      "name": "stage_name",
+      "title": "阶段名称",
+      "type": "String"
+    },
+    {
+      "name": "stage_icon",
+      "title": "阶段图标",
+      "type": "String"
+    },
+    {
+      "name": "sort_order",
+      "title": "排序",
+      "type": "Number"
+    },
+    {
+      "name": "is_active",
+      "title": "是否启用",
+      "type": "Boolean"
+    }
+  ]
+}

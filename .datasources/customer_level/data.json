@@ -1,0 +1,42 @@
+[
+  {
+    "_id": "level_a",
+    "level_code": "A",
+    "level_name": "A级客户",
+    "level_color": "#EF4444",
+    "sort_order": 1,
+    "is_active": true,
+    "createdAt": 1704067200000,
+    "updatedAt": 1704067200000
+  },
+  {
+    "_id": "level_b",
+    "level_code": "B",
+    "level_name": "B级客户",
+    "level_color": "#F97316",
+    "sort_order": 2,
+    "is_active": true,
+    "createdAt": 1704067200000,
+    "updatedAt": 1704067200000
+  },
+  {
+    "_id": "level_c",
+    "level_code": "C",
+    "level_name": "C级客户",
+    "level_color": "#EAB308",
+    "sort_order": 3,
+    "is_active": true,
+    "createdAt": 1704067200000,
+    "updatedAt": 1704067200000
+  },
+  {
+    "_id": "level_d",
+    "level_code": "D",
+    "level_name": "D级客户",
+    "level_color": "#22C55E",
+    "sort_order": 4,
+    "is_active": true,
+    "createdAt": 1704067200000,
+    "updatedAt": 1704067200000
+  }
+]

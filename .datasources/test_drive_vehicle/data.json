@@ -1,0 +1,38 @@
+[
+  {
+    "_id": "vehicle_model_3",
+    "vehicle_code": "model_3",
+    "vehicle_name": "Model 3",
+    "sort_order": 1,
+    "is_active": true,
+    "createdAt": 1704067200000,
+    "updatedAt": 1704067200000
+  },
+  {
+    "_id": "vehicle_model_y",
+    "vehicle_code": "model_y",
+    "vehicle_name": "Model Y",
+    "sort_order": 2,
+    "is_active": true,
+    "createdAt": 1704067200000,
+    "updatedAt": 1704067200000
+  },
+  {
+    "_id": "vehicle_model_s",
+    "vehicle_code": "model_s",
+    "vehicle_name": "Model S",
+    "sort_order": 3,
+    "is_active": true,
+    "createdAt": 1704067200000,
+    "updatedAt": 1704067200000
+  },
+  {
+    "_id": "vehicle_model_x",
+    "vehicle_code": "model_x",
+    "vehicle_name": "Model X",
+    "sort_order": 4,
+    "is_active": true,
+    "createdAt": 1704067200000,
+    "updatedAt": 1704067200000
+  }
+]

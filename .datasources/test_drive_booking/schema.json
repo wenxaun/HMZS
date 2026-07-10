@@ -1,0 +1,84 @@
+{
+  "name": "test_drive_booking",
+  "label": "预约试驾",
+  "description": "预约试驾记录表",
+  "fields": [
+    {
+      "name": "customer_id",
+      "label": "客户ID",
+      "type": "string",
+      "description": "关联的客户ID",
+      "required": true
+    },
+    {
+      "name": "customer_name",
+      "label": "客户姓名",
+      "type": "string",
+      "description": "客户姓名",
+      "required": true
+    },
+    {
+      "name": "booking_type",
+      "label": "预约类型",
+      "type": "string",
+      "description": "预约类型：试驾、试乘",
+      "required": true
+    },
+    {
+      "name": "test_drive_scenario",
+      "label": "试驾场景",
+      "type": "string",
+      "description": "试驾场景：门店试驾、上门试驾",
+      "required": true
+    },
+    {
+      "name": "car_model",
+      "label": "试驾车型",
+      "type": "string",
+      "description": "试驾车型",
+      "required": true
+    },
+    {
+      "name": "test_drive_time",
+      "label": "试驾时间",
+      "type": "datetime",
+      "description": "预约的试驾时间",
+      "required": true
+    },
+    {
+      "name": "test_drive_consultant",
+      "label": "试驾顾问",
+      "type": "string",
+      "description": "试驾顾问姓名",
+      "required": true
+    },
+    {
+      "name": "remarks",
+      "label": "备注",
+      "type": "text",
+      "description": "备注信息",
+      "required": false
+    },
+    {
+      "name": "status",
+      "label": "状态",
+      "type": "string",
+      "description": "预约状态：待确认、已确认、已完成、已取消",
+      "required": true
+    },
+    {
+      "name": "created_by",
+      "label": "创建人",
+      "type": "string",
+      "description": "创建人ID",
+      "required": true
+    },
+    {
+      "name": "created_at",
+      "label": "创建时间",
+      "type": "datetime",
+      "description": "记录创建时间",
+      "required": true
+    }
+  ]
+}

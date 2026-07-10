@@ -1,0 +1,50 @@
+[
+  {
+    "_id": "1",
+    "stat_date": "2026-07-10",
+    "period_type": "day",
+    "customers": 12,
+    "leads": 8,
+    "appointments": 5,
+    "small_deposit": 3,
+    "big_deposit": 2,
+    "defeated": 1,
+    "pending_orders": 6,
+    "completed_orders": 4,
+    "is_active": true,
+    "createdAt": 1752163200000,
+    "updatedAt": 1752163200000
+  },
+  {
+    "_id": "2",
+    "stat_date": "2026-07-10",
+    "period_type": "week",
+    "customers": 45,
+    "leads": 32,
+    "appointments": 18,
+    "small_deposit": 10,
+    "big_deposit": 6,
+    "defeated": 3,
+    "pending_orders": 15,
+    "completed_orders": 12,
+    "is_active": true,
+    "createdAt": 1752163200000,
+    "updatedAt": 1752163200000
+  },
+  {
+    "_id": "3",
+    "stat_date": "2026-07-10",
+    "period_type": "month",
+    "customers": 156,
+    "leads": 98,
+    "appointments": 62,
+    "small_deposit": 35,
+    "big_deposit": 22,
+    "defeated": 12,
+    "pending_orders": 48,
+    "completed_orders": 38,
+    "is_active": true,
+    "createdAt": 1752163200000,
+    "updatedAt": 1752163200000
+  }
+]

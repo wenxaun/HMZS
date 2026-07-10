@@ -1,0 +1,62 @@
+[
+  {
+    "_id": "mapping_1",
+    "stage_code": "沟通",
+    "stage_name": "沟通",
+    "allowed_levels": ["A", "B", "C", "D"],
+    "description": "沟通阶段允许所有等级的客户",
+    "is_active": true,
+    "createdAt": 1749033600000,
+    "updatedAt": 1749033600000
+  },
+  {
+    "_id": "mapping_2",
+    "stage_code": "预约",
+    "stage_name": "预约",
+    "allowed_levels": ["A", "B", "C", "D"],
+    "description": "预约阶段允许所有等级的客户",
+    "is_active": true,
+    "createdAt": 1749033600000,
+    "updatedAt": 1749033600000
+  },
+  {
+    "_id": "mapping_3",
+    "stage_code": "试驾",
+    "stage_name": "试驾",
+    "allowed_levels": ["A", "B", "C"],
+    "description": "试驾阶段仅允许A、B、C级客户",
+    "is_active": true,
+    "createdAt": 1749033600000,
+    "updatedAt": 1749033600000
+  },
+  {
+    "_id": "mapping_4",
+    "stage_code": "小订",
+    "stage_name": "小订",
+    "allowed_levels": ["A", "B"],
+    "description": "小订阶段仅允许A、B级客户",
+    "is_active": true,
+    "createdAt": 1749033600000,
+    "updatedAt": 1749033600000
+  },
+  {
+    "_id": "mapping_5",
+    "stage_code": "大定",
+    "stage_name": "大定",
+    "allowed_levels": ["A"],
+    "description": "大定阶段仅允许A级客户",
+    "is_active": true,
+    "createdAt": 1749033600000,
+    "updatedAt": 1749033600000
+  },
+  {
+    "_id": "mapping_6",
+    "stage_code": "战败",
+    "stage_name": "战败",
+    "allowed_levels": ["A", "B", "C", "D"],
+    "description": "战败阶段允许所有等级的客户",
+    "is_active": true,
+    "createdAt": 1749033600000,
+    "updatedAt": 1749033600000
+  }
+]

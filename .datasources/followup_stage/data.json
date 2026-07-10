@@ -1,0 +1,62 @@
+[
+  {
+    "_id": "stage_communication",
+    "stage_code": "communication",
+    "stage_name": "沟通",
+    "stage_icon": "message-circle",
+    "sort_order": 1,
+    "is_active": true,
+    "createdAt": 1704067200000,
+    "updatedAt": 1704067200000
+  },
+  {
+    "_id": "stage_appointment",
+    "stage_code": "appointment",
+    "stage_name": "预约",
+    "stage_icon": "calendar",
+    "sort_order": 2,
+    "is_active": true,
+    "createdAt": 1704067200000,
+    "updatedAt": 1704067200000
+  },
+  {
+    "_id": "stage_test_drive",
+    "stage_code": "test_drive",
+    "stage_name": "试驾",
+    "stage_icon": "car",
+    "sort_order": 3,
+    "is_active": true,
+    "createdAt": 1704067200000,
+    "updatedAt": 1704067200000
+  },
+  {
+    "_id": "stage_small_deposit",
+    "stage_code": "small_deposit",
+    "stage_name": "小订",
+    "stage_icon": "file-check",
+    "sort_order": 4,
+    "is_active": true,
+    "createdAt": 1704067200000,
+    "updatedAt": 1704067200000
+  },
+  {
+    "_id": "stage_big_deposit",
+    "stage_code": "big_deposit",
+    "stage_name": "大定",
+    "stage_icon": "credit-card",
+    "sort_order": 5,
+    "is_active": true,
+    "createdAt": 1704067200000,
+    "updatedAt": 1704067200000
+  },
+  {
+    "_id": "stage_failed",
+    "stage_code": "failed",
+    "stage_name": "战败",
+    "stage_icon": "x-circle",
+    "sort_order": 6,
+    "is_active": true,
+    "createdAt": 1704067200000,
+    "updatedAt": 1704067200000
+  }
+]

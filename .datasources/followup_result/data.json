@@ -1,0 +1,32 @@
+[
+  {
+    "_id": "result_continue",
+    "result_code": "continue",
+    "result_name": "继续跟进",
+    "result_type": "normal",
+    "sort_order": 1,
+    "is_active": true,
+    "createdAt": 1704067200000,
+    "updatedAt": 1704067200000
+  },
+  {
+    "_id": "result_next_day",
+    "result_code": "next_day",
+    "result_name": "次日",
+    "result_type": "scheduled",
+    "sort_order": 2,
+    "is_active": true,
+    "createdAt": 1704067200000,
+    "updatedAt": 1704067200000
+  },
+  {
+    "_id": "result_failed",
+    "result_code": "failed",
+    "result_name": "战败",
+    "result_type": "negative",
+    "sort_order": 3,
+    "is_active": true,
+    "createdAt": 1704067200000,
+    "updatedAt": 1704067200000
+  }
+]

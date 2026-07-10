@@ -1,0 +1,31 @@
+{
+  "name": "followup_result",
+  "title": "跟进结果配置",
+  "schemas": [
+    {
+      "name": "result_code",
+      "title": "结果编码",
+      "type": "String"
+    },
+    {
+      "name": "result_name",
+      "title": "结果名称",
+      "type": "String"
+    },
+    {
+      "name": "result_type",
+      "title": "结果类型",
+      "type": "String"
+    },
+    {
+      "name": "sort_order",
+      "title": "排序",
+      "type": "Number"
+    },
+    {
+      "name": "is_active",
+      "title": "是否启用",
+      "type": "Boolean"
+    }
+  ]
+}

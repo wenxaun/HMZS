@@ -1,0 +1,61 @@
+{
+  "name": "today_todo",
+  "title": "今日待办",
+  "schemas": [
+    {
+      "name": "todo_type",
+      "title": "待办类型",
+      "type": "String"
+    },
+    {
+      "name": "todo_type_code",
+      "title": "待办类型编码",
+      "type": "String"
+    },
+    {
+      "name": "title",
+      "title": "待办标题",
+      "type": "String"
+    },
+    {
+      "name": "icon",
+      "title": "图标名称",
+      "type": "String"
+    },
+    {
+      "name": "customer_id",
+      "title": "关联客户ID",
+      "type": "String"
+    },
+    {
+      "name": "customer_name",
+      "title": "关联客户姓名",
+      "type": "String"
+    },
+    {
+      "name": "deadline",
+      "title": "截止时间",
+      "type": "DateTime"
+    },
+    {
+      "name": "complete_status",
+      "title": "完成状态",
+      "type": "String"
+    },
+    {
+      "name": "count",
+      "title": "待办数量",
+      "type": "Number"
+    },
+    {
+      "name": "priority",
+      "title": "优先级",
+      "type": "String"
+    },
+    {
+      "name": "is_active",
+      "title": "是否启用",
+      "type": "Boolean"
+    }
+  ]
+}

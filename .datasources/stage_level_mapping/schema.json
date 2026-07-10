@@ -1,0 +1,34 @@
+{
+  "name": "stage_level_mapping",
+  "title": "跟进阶段与客户等级联动配置",
+  "schemas": [
+    {
+      "name": "stage_code",
+      "title": "阶段编码",
+      "type": "String"
+    },
+    {
+      "name": "stage_name",
+      "title": "阶段名称",
+      "type": "String"
+    },
+    {
+      "name": "allowed_levels",
+      "title": "允许的客户等级",
+      "type": "Array",
+      "items": {
+        "type": "String"
+      }
+    },
+    {
+      "name": "description",
+      "title": "配置说明",
+      "type": "String"
+    },
+    {
+      "name": "is_active",
+      "title": "是否启用",
+      "type": "Boolean"
+    }
+  ]
+}

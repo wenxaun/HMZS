@@ -1,0 +1,26 @@
+{
+  "name": "test_drive_vehicle",
+  "title": "试驾车型配置",
+  "schemas": [
+    {
+      "name": "vehicle_code",
+      "title": "车型编码",
+      "type": "String"
+    },
+    {
+      "name": "vehicle_name",
+      "title": "车型名称",
+      "type": "String"
+    },
+    {
+      "name": "sort_order",
+      "title": "排序",
+      "type": "Number"
+    },
+    {
+      "name": "is_active",
+      "title": "是否启用",
+      "type": "Boolean"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "_id": "method_phone",
+    "method_code": "phone",
+    "method_name": "电话",
+    "method_icon": "phone",
+    "sort_order": 1,
+    "is_active": true,
+    "createdAt": 1704067200000,
+    "updatedAt": 1704067200000
+  },
+  {
+    "_id": "method_wechat",
+    "method_code": "wechat",
+    "method_name": "微信",
+    "method_icon": "message-circle",
+    "sort_order": 2,
+    "is_active": true,
+    "createdAt": 1704067200000,
+    "updatedAt": 1704067200000
+  },
+  {
+    "_id": "method_face",
+    "method_code": "face",
+    "method_name": "面谈",
+    "method_icon": "users",
+    "sort_order": 3,
+    "is_active": true,
+    "createdAt": 1704067200000,
+    "updatedAt": 1704067200000
+  }
+]
